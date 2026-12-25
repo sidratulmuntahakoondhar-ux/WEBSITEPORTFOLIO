@@ -1,10 +1,17 @@
+import heroCinemaSuite from '../assets/images/hero_cinema_suite_1798206141207.jpg';
+import aboutEditorStudio from '../assets/images/about_editor_studio_1798206141993.jpg';
+import portfolioHotelResort from '../assets/images/portfolio_hotel_resort_1798206143747.jpg';
+import portfolioCommercialProduct from '../assets/images/portfolio_commercial_product_1798206143884.jpg';
+import portfolioCinematicEdit from '../assets/images/portfolio_cinematic_edit_1798206144199.jpg';
+import portfolioReelsVertical from '../assets/images/portfolio_reels_vertical_1798206142315.jpg';
+
 /**
  * ============================================================================
  *  PORTFOLIO CONFIGURATION — NAZAR MUHAMMAD
  * ============================================================================
  *  Update your name, contact links, social handles, and portfolio videos here.
  *  You can also add/edit video links directly inside the website using the
- *  "Edit Portfolio" button in the Portfolio section (saved to localStorage),
+ *  "Manage Videos" button in the Portfolio section (saved to localStorage),
  *  then copy the generated code back into this file for permanent updates.
  * ============================================================================
  */
@@ -67,8 +74,8 @@ export const SITE_CONFIG = {
    * Leave empty to show the studio preview still with option to attach a link.
    */
   showreelUrl: '',
-  heroBackgroundImage: '/src/assets/images/hero_cinema_suite_1798206141207.jpg',
-  aboutImage: '/src/assets/images/about_editor_studio_1798206141993.jpg',
+  heroBackgroundImage: heroCinemaSuite,
+  aboutImage: aboutEditorStudio,
   contact: {
     phoneDisplay: '03121388422',
     whatsappNumber: '923121388422',
@@ -187,7 +194,7 @@ export const DEFAULT_PORTFOLIO_ITEMS: PortfolioItem[] = [
     duration: '01:45',
     description:
       'Preview placeholder for a luxury hotel and resort film. Replace this entry with your own twilight architecture reel, suite tour, or hospitality promo.',
-    thumbnail: '/src/assets/images/portfolio_hotel_resort_1798206143747.jpg',
+    thumbnail: portfolioHotelResort,
     videoUrl: '',
     featured: true,
   },
@@ -199,7 +206,7 @@ export const DEFAULT_PORTFOLIO_ITEMS: PortfolioItem[] = [
     duration: '00:38',
     description:
       'Preview placeholder for high-impact vertical Reels and TikTok cuts featuring beat-synced pacing, reflective night grading, and dynamic speed ramps.',
-    thumbnail: '/src/assets/images/portfolio_reels_vertical_1798206142315.jpg',
+    thumbnail: portfolioReelsVertical,
     videoUrl: '',
   },
   {
@@ -210,7 +217,7 @@ export const DEFAULT_PORTFOLIO_ITEMS: PortfolioItem[] = [
     duration: '00:52',
     description:
       'Preview placeholder for a macro product advertisement. Ideal for luxury goods, fragrance, watches, technology, and brand launch spots.',
-    thumbnail: '/src/assets/images/portfolio_commercial_product_1798206143884.jpg',
+    thumbnail: portfolioCommercialProduct,
     videoUrl: '',
   },
   {
@@ -221,7 +228,7 @@ export const DEFAULT_PORTFOLIO_ITEMS: PortfolioItem[] = [
     duration: '02:30',
     description:
       'Preview placeholder for an atmospheric short film, travel edit, or documentary-style narrative finished with anamorphic framing and rich film grading.',
-    thumbnail: '/src/assets/images/portfolio_cinematic_edit_1798206144199.jpg',
+    thumbnail: portfolioCinematicEdit,
     videoUrl: '',
   },
   {

@@ -324,7 +324,7 @@ export function PortfolioManagerModal({
                   <input
                     id="pm-thumb"
                     type="text"
-                    placeholder="/src/assets/images/... or https://..."
+                    placeholder="https://... or /images/cover.jpg"
                     value={selectedItem.thumbnail}
                     onChange={(e) => updateField('thumbnail', e.target.value)}
                     className="mt-1.5 w-full border border-[#28231B] bg-[#070707] px-3.5 py-2.5 text-sm text-[#F5F2EB] placeholder:text-[#6B6559] focus:border-[#D4AF37] focus:outline-none"
