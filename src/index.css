@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #070707;
+  --color-onyx: #0f0e0c;
+  --color-charcoal: #161411;
+  --color-gold: #d4af37;
+  --color-gold-light: #e7c967;
+  --color-gold-muted: #9e822a;
+  --color-ivory: #f5f2eb;
+  --color-stone: #b8b2a6;
+  --color-hairline: #28231b;
+}
+
+@layer base {
+  html {
+    background-color: #070707;
+    color: #f5f2eb;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: #070707;
+    color: #f5f2eb;
+    overflow-x: hidden;
+  }
+
+  :focus-visible {
+    outline: 2px solid #d4af37;
+    outline-offset: 2px;
+  }
+}
+
+/* Editorial film grain veil */
+.film-grain {
+  background-image: radial-gradient(rgba(212, 175, 55, 0.06) 0.5px, transparent 0.5px);
+  background-size: 4px 4px;
+}
+
+/* Subtle gold hairline sheen text */
+.text-gold-gradient {
+  background: linear-gradient(120deg, #f3dc8a 0%, #d4af37 45%, #b38e29 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Compositor-only hero slow push-in */
+@keyframes kenBurnsSlow {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.06) translate3d(-0.5%, -0.5%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+.animate-ken-burns {
+  animation: kenBurnsSlow 28s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Subtle horizontal marquee divider */
+@keyframes marqueeScroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 38s linear infinite;
+  will-change: transform;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-ken-burns,
+  .animate-marquee {
+    animation: none;
+  }
+}
+
+/* Custom dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070707;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2e281d;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a68629;
+}
